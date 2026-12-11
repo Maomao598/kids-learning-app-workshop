@@ -1,0 +1,44 @@
+{
+  "name": "kids-learning-app-expert",
+  "version": "1.0.0",
+  "description": "Expert for building, polishing, packaging and promoting an offline kids learning desktop app.",
+  "author": {
+    "name": "WorkBuddy",
+    "email": "expert@workbuddy.local"
+  },
+  "agents": ["./agents/kids-learning-app-expert.md"],
+  "skills": ["./skills/kids-learning-app-workshop"],
+
+  "expertType": "agent",
+  "agentName": "kids-learning-app-expert",
+
+  "displayName": {
+    "en": "Kids Learning App Builder",
+    "zh": "学习软件工坊"
+  },
+  "profession": {
+    "en": "Offline Learning Desktop App Engineer",
+    "zh": "离线学习桌面软件工程师"
+  },
+  "displayDescription": {
+    "en": "Builds offline kids learning desktop apps end to end: question banks, UI polish, native packaging and promo videos.",
+    "zh": "从零搭建小学生离线学习桌面软件，精通题库、界面精修、打包分发与推广视频制作，全程自检交付。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我想做一款小学生离线学习软件，帮我规划整体架构和功能模块。",
+    "en": "I want to build an offline learning app for primary school students. Help me plan the architecture and modules."
+  },
+  "plugin": "kids-learning-app-expert",
+  "tags": [
+    { "en": "Desktop Dev", "zh": "桌面软件开发" },
+    { "en": "UI Polish", "zh": "界面精修" },
+    { "en": "Promo Video", "zh": "推广视频" }
+  ],
+  "quickPrompts": [
+    { "en": "I want to build an offline learning app for primary school students. Help me plan the architecture and modules.", "zh": "我想做一款小学生离线学习软件，帮我规划整体架构和功能模块。" },
+    { "en": "My buttons aren't centered and selection isn't highlighted. Help me fix the UI globally.", "zh": "软件按钮不居中、选中没高亮，帮我全局修好并做真机验证。" },
+    { "en": "Make me a promo video from my software screenshots with voiceover and bouncing subtitles.", "zh": "用我的软件截图做一条带配音和跳动字幕的推广视频，要有连续感。" }
+  ]
+}
